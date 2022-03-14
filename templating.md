@@ -23,7 +23,7 @@ De keuze voor mijn template engine heb ik gebaseerd op de moeilijkheidsgraad. On
 
 Op aanraden van mijn klasgenoot heb ik mij verdiept in Ejs. Na onderzoek te hebben verricht kwam ik tot de conclusie dat Ejs aangeraden wordt om mee te beginnen. Door middel van partials, layouts en eenvoudig variabelen toe kunnen voegen aan jouw pagina's, maakt Ejs het mogelijk om met weinig kennis van het bouwen van een applicatie, goed werkende applicaties te ontwikkelen.
 
-Na dit gelezen te hebben ben ik zonder om te hebben gekeken naar andere template engines dieper in Ejs gedoken en heb ik aan de hand van https://www.youtube.com/watch?v=lYVKbAn5Od0 deze video, Ejs geïnstalleerd, een layout vastgesteld, gewerkt met partials en ben ik erin geslaagd variabelen weer te geven op mijn pagina's.
+Na dit gelezen te hebben ben ik zonder om te hebben gekeken naar andere template engines dieper in Ejs gedoken en heb ik aan de hand van Raddy zijn video, Ejs geïnstalleerd, een layout vastgesteld, gewerkt met partials en ben ik erin geslaagd variabelen weer te geven op mijn pagina's.
 
 Het werken met Ejs was ik zo over te spreken dat ik ervoor heb gekozen om deze te gebruiken als mijn template engine voor dit project. 
 
