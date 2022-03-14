@@ -16,7 +16,7 @@
 👢 &nbsp;[Templating Engine](https://github.com/Marengd/pt-matching-app/wiki/templating) <br>
 👢 &nbsp;[Database Structure](https://github.com/Marengd/pt-matching-app/wiki/database) <br>
 ## Client-side
-👞 &nbsp;[JavaScript Concepts](https://github.com/Marengd/pt-matching-app/wiki/javascript) <br>
+👞 &nbsp;[JavaScript Concepts](https://github.com/Marengd/pt-matching-app-21-22/wiki/javascript) <br>
 👞 &nbsp;[Component](https://github.com/Marengd/pt-matching-app/wiki/component) <br>
 
 ## Meta 
