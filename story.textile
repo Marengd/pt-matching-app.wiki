@@ -1,0 +1,15 @@
+# Job Story
+
+Op basis van mijn concept heb ik 5 'job stories' uitgewerkt om er vervolgens één te kiezen voor het uitwerken van mijn 'requirement list'.
+
+<br>
+
+1. Wanneer ik niet weet welke schoenen ik aan zou willen schaffen, wil ik verschillende schoenen voorgeschoteld krijgen zodat ik daar eventueel een keuze uit zou kunnen maken.
+
+2. wanneer ik naar een overzicht met bijpassende schoenen bekijk, wil ik de mogelijkheid hebben om doorgelinkt te worden naar de winkel zodat ik deze direct kan kopen.
+
+3. Wanneer ik een nieuwe kleding heb gekocht wil ik een overzicht van verschillende bijpassende schoenen te zien krijgen zodat ik zelf een keuze kan maken.
+
+4. Wanneer ik een outfit heb samengesteld wil ik weten welke schoenen daar het best bijpassen zodat ik de outfit compleet kan maken.
+
+5. Wanneer ik een overzicht van bijpassende schoenen bekijk wil ik deze kunnen sorteren op gelegenheid.

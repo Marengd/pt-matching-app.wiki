@@ -1,0 +1,9 @@
+# Interface
+
+Met een eerste idee voor een concept, mijn gekozen 'job story' en uitgewerkte 'requirement list' ben ik aan de slag gegaan met het ontwerpen van de wireframes die nodig zijn voor de wireflow.
+
+!https://github.com/Marengd/pt-matching-app-21-22/blob/main/images_wiki/wireframes.jpg!
+
+<br>
+
+!https://github.com/Marengd/pt-matching-app-21-22/blob/main/images_wiki/wireflow.png!

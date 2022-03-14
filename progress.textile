@@ -1,0 +1,124 @@
+# Progress
+
+Proces
+
+
+
+
+
+
+
+
+Week 1
+
+
+ 
+
+    
+  
+  
+<br>
+
+   
+Kick Off
+
+Februari, 1 2022. Tijdens de eerste werkgroep hebben we te horen gekregen wat er van ons wordt verwacht de aankomende weken. Aangezien het project bestaat uit een individuele en gezamenlijke opdracht zijn we direct aan de slag gegaan met de voorbereidingen voor de individuele opdracht. 
+  
+Zo was het de bedoeling om na te denken over een 'matching applicatie' waar je vervolgens één feature van gaat uitwerken. Om op ideeën te komen zijn we aan de slag gegaan met een sessie ideeën genereren, om vervolgens één idee te kiezen waar jij verder mee aan de slag zou willen gaan. Vervolgens hebben we de opdracht gekregen om vijf job stories en een requirement list voor dit concept uit te werken. Daarnaast is het de bedoeling om de wireframes die nodig zijn om het doel te behalen te ontwerpen en deze bij de hand te hebben voor de eerstvolgende bijeenkomst.  
+  
+Aan de slag!  
+  
+
+
+
+
+
+
+
+
+
+
+Week 2
+
+
+  
+  
+
+    
+  
+  
+<br>
+
+   
+Sprint 
+  
+[ Wordt bijgewerkt .. 🤒 .. ]  
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+Week 3
+
+
+  
+
+    
+  
+  
+<br>
+
+   
+Sprint 
+  
+Februari, 21 2022. Na een week ziek te zijn geweest ben ik er een korte periode uitgeweest. Deze vakantie was dan ook ideaal om het een en ander op te pakken wat ik een korte tijd links heb laten liggen. Zo ben ik deze week tot rust gekomen, heb ik de laatste paar aanpassingen gedaan aan mijn portfolio, heb ik gewerkt aan opdrachten voor het vak 'commercieel ontwerpen' en ben ik aan de slag gegaan met Block Tech door de stof met de bijbehorende presentatie door te nemen.
+  
+Daarnaast ben ik verder gegaan met mijn concept en heb ik door middel van de 'template engine' Ejs mijn wireframes uitgewerkt in HTML en CSS zodat de basis er in ieder geval staat en ik geoefend heb met het gebruiken van een template engine. In de toekomst kan ik dit eventueel nog aanpassen of wisselen van template engine. 
+  
+Het werken van Ejs verliep namelijk zonder al teveel moeite, mede dankzij mijn klasgenoot Cheun Yin die zo attent was om mij deze YouTube video door te sturen https://www.youtube.com/watch?v=lYVKbAn5Od0 hierin wordt op beginnersniveau uitgelegd hoe Ejs werkt en wat de mogelijkheden zijn. 
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+Week 4
+
+
+  
+  
+
+    
+  
+  
+<br>
+
+   
+Sprint 
+  
+
+  
+
+  
+
+
+
+
+
+
+
