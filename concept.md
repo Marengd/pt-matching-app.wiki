@@ -1,4 +1,4 @@
-Ideation
+# Ideation
 
 Februari, 1 2022. Tijdens de eerste werkgroep hebben we ter voorbereiding de opdracht gekregen, om na te denken over een concept waar we de aankomende vier weken mee aan de slag willen gaan en één "feature" van dit concept tot in detail uit te werken.
 
@@ -9,7 +9,7 @@ Om op een concept te komen heb ik alle woorden die in mij opkwamen bij het horen
 <br>
 
 
-Concept
+# Concept
 
 Hebben we het over 'matching' is het eerste wat in mij opkomt de applicatie Tinder en het koppelen van personen met dezelfde interesse. Het woord 'matching' hoeft niet gelimiteerd te zijn aan personen met dezelfde interesses en zou dus ook gezien kunnen worden als het koppelen van een persoon aan een product.
 
