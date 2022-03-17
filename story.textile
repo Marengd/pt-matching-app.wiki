@@ -1,6 +1,6 @@
-# Job Story
+<h1> Job Story </h1>
 
-Op basis van mijn concept heb ik 5 'job stories' uitgewerkt om er vervolgens één te kiezen voor het uitwerken van mijn 'requirement list'.
+<h3> Op basis van mijn concept heb ik 5 'job stories' uitgewerkt om er vervolgens één te kiezen voor het uitwerken van mijn 'requirement list'. </h3>
 
 <br>
 
