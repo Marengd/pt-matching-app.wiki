@@ -1,6 +1,8 @@
-<h1>Feedback</h1>‏‏‎‏‏‎‏
+# Feedback‏‏‎‏‏‎‏
 
 
+
+## Feedback 1
 
 Hey Danian,
 
@@ -13,8 +15,8 @@ Probeer ook alle tabs onder configuration in je wiki nog in te vullen, dit zal j
 
 
 <br>
-<br>
 
 
+# Feedback 2
 
 Hi Danian, je hebt een goede basis staan. Ik zou je aanraden om zo snel mogelijk met de volgende opdrachten aan de slag te gaan, deze zijn uitdagend maar hoe eerder je hiermee begint hoe beter. Dan zal je applicatie ook een stuk meer vorm krijgen. Ga zo door!!
